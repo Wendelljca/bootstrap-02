@@ -1,0 +1,185 @@
+/* ESTILOS GLOBAIS
+-------------------------------------------------- */
+/* Padding abaixo do footer e texto mais suave no <body> */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #ffffff;
+  background-color: #1A1A0F;
+}
+ main {
+  background-color: #1A1A0F;
+ }/* Cor para fundo daora: 1A1A0F */
+/* CUSTOMIZA O CAROUSEL
+-------------------------------------------------- */
+
+/* Classe base do carousel */
+.carousel {
+  margin-bottom: 4rem;
+}
+
+/* Já que usamos posicionamento de imagens, precisaremos fazer alguns ajustes na legenda */
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+/* Declaramos alturas, devido ao posicionamento do elemento img */
+.carousel-item {
+  height: 32rem;
+  background-color: #777;
+}
+.carousel-item > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  height: 32rem;
+}
+
+
+/* CONTEÚDO DO MARKETING
+-------------------------------------------------- */
+
+/* Alinha, centralmente, o texto dentro das três colunas abaixo do carousel */
+.marketing .col-lg-4 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+.marketing h2 {
+  font-weight: 400;
+}
+.marketing .col-lg-4 p {
+  margin-right: .75rem;
+  margin-left: .75rem;
+}
+
+
+/* Featrurezinhas
+------------------------- */
+
+.featurette-divider {
+  margin: 5rem 0; /* Espaça o elemento <hr> mais */
+}
+
+/* Afina os cabeçalhos de marketing */
+.featurette-heading {
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -.05rem;
+}
+
+
+/* CSS RESPONSIVE
+-------------------------------------------------- */
+
+@media (min-width: 40em) {
+  /* Aumenta o tamanho do conteúdo do carousel */
+  .carousel-caption p {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+
+  .featurette-heading {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 62em) {
+  .featurette-heading {
+    margin-top: 7rem;
+  }
+}
+
+
+.marca_texto {
+  color: #ffcc00;
+}
+
+.text_bold {
+  font-weight: bold !important;
+}
+
+.text_normal {
+  font-weight: lighter !important;
+}
+
+.topo_20 {
+  margin-top: 20px;
+}
+
+.separa_conteudo {
+  margin-top: 40px;
+}
+
+.nav_primary {
+  background-color: #ffcc00;
+}
+
+.navbar-brand {
+  color: #000000 !important;
+}
+
+.footer_primary {
+  background-color: #4e5d3f !important;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.alinha_centro {
+  text-align: center;
+}
+
+
+#marketing {
+  background-image: url(assets/images/fundo_talvez.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 30px;
+  border-radius: 10px;
+}
+.form-inline {
+position: relative;
+top: 8px;
+}
+
+
+.titulo {
+  font-weight: 500!important;
+  color: #fff700;
+  font-size: 40px;
+}
+.paragrafo {
+  font-weight: normal!important;
+  color: #c8dec6;
+  border-radius: 20px;
+  font-size: 20px;
+  padding: 20px 40px 20px 40px;
+}
+
+.borda {
+  border-radius: 40px;
+}
+.nav-link {
+  color: #40592E !important;
+  font-size: 20px;
+}
+
+.nav-link:hover {
+  transition: 0.8s;
+  color: #799067 !important;
+}
+
+
+.row {
+  margin-right: -25px;
+  margin-left: -25px;
+}
+
